@@ -16,7 +16,7 @@ That's it! Docker handles everything else.
 ```bash
 # 1. Clone repository
 git clone <repository-url>
-cd knostic.nosync
+cd <folder>
 
 # 2. Copy environment file (uses safe defaults)
 cp .env.example .env
