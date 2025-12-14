@@ -190,7 +190,7 @@ Computes:
 ## 📁 Project Structure
 
 ```
-knostic/
+root/
 ├── server/                      # NestJS Backend
 │   ├── src/
 │   │   ├── common/             # Shared utilities (DTOs, filters, interceptors)
@@ -595,7 +595,3 @@ docker compose logs web
 ## License
 
 MIT
-
-## Author
-
-Senior Architect - Knostic Home Assignment
